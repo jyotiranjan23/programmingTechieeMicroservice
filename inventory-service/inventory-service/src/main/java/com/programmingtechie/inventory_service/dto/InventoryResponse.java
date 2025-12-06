@@ -11,5 +11,5 @@ import lombok.NoArgsConstructor;
 @Builder
 public class InventoryResponse {
     private String skuCode;
-    private boolean isInStuck;
+    private int quantity;
 }

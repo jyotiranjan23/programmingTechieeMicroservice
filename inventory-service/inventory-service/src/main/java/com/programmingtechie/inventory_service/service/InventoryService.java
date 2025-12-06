@@ -20,7 +20,7 @@ public class InventoryService {
                .map(inventory ->
                    InventoryResponse.builder()
                            .skuCode(inventory.getSkuCode())
-                           .isInStuck(inventory.getQuantity() > 0)
+                           .quantity(inventory.getQuantity())
                            .build()
                ).toList();
 
